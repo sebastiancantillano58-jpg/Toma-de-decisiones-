@@ -1,0 +1,48 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+2
+13
+estatura_niño
+1
+0
+14
+estatura_metro
+1
+0
+4
+1
+35
+'¿cuanto es la estatura del niño?' 
+5
+1
+13
+estatura_niño
+4
+1
+52
+'¿cuanto es la estatura para entrar a la atraccion?'
+5
+1
+14
+estatura_metro
+7
+0
+1
+29
+estatura_niño>=estatura_metro
+4
+1
+31
+'no podre subir a la atraccion'
+13
+4
+1
+27
+'pude subir a la atraccion'
+13
+1

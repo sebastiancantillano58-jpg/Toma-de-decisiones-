@@ -1,0 +1,52 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+2
+n1
+1
+0
+2
+n2
+1
+0
+1
+r
+1
+0
+4
+1
+34
+'por favor ingrese n1(dividiendo)'
+5
+1
+2
+n1
+4
+1
+31
+'por favor ingrese n2(divisor)'
+5
+1
+2
+n2
+7
+0
+1
+5
+n1=n2
+4
+1
+20
+'el resultado es:',r
+13
+4
+1
+36
+'error no se puede dividir por cero'
+13
+1

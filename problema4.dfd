@@ -1,0 +1,48 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+2
+5
+saldo
+1
+0
+6
+retiro
+1
+0
+4
+1
+36
+'¿cuanto saldo tienes en tu cuenta?'
+5
+1
+5
+saldo
+4
+1
+33
+'¿cuanto dinero quieres retirar?'
+5
+1
+6
+retiro
+7
+0
+1
+13
+saldo>=retiro
+4
+1
+20
+'saldo insuficiente'
+13
+4
+1
+29
+'transaccion.retiresu dinero'
+13
+1

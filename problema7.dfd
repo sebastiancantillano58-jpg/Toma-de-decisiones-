@@ -1,0 +1,48 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+2
+13
+alarma_semana
+1
+0
+17
+alarma_fin_semana
+1
+0
+4
+1
+42
+'¿ ah que hora me despierto en la semana?'
+5
+1
+13
+alarma_semana
+4
+1
+48
+'¿ah que hora me despierto en el fin de semana?'
+5
+1
+17
+alarma_fin_semana
+7
+0
+1
+31
+alarma_semana=alarma_fin_semana
+4
+1
+18
+'me levanto tarde'
+13
+4
+1
+21
+'me levanto temprano'
+13
+1
